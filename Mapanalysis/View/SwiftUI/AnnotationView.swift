@@ -20,7 +20,7 @@ struct AnnotationView: View {
 				}) {
 					Text(favoriteButtonTitle)
 						.font(.system(size: 14, weight: .semibold))
-						.foregroundColor(.yellow)
+						.foregroundColor(.white)
 						.padding(.horizontal, 16)
 						.padding(.vertical, 8)
 						.background(Color.purple)

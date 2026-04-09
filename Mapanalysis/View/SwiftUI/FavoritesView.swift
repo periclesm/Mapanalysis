@@ -17,7 +17,7 @@ struct FavoritesView: View {
 			VStack {
 				Spacer()
 				Text("Favorites")
-					.foregroundColor(.white)
+					.foregroundColor(.purple)
 					.font(.system(size: 28, weight: .bold))
 					.frame(maxWidth: .infinity, alignment: .leading)
 					.padding(.leading, 20)
@@ -54,7 +54,6 @@ struct FavoritesView: View {
 				}
 			}
 		}
-		.background(.purple)
 	}
 	
 	private func delete(at offsets: IndexSet) {

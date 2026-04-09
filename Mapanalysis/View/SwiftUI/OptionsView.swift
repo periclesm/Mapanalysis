@@ -21,7 +21,7 @@ struct OptionsView: View {
 				Spacer()
 				
 				Text("Options")
-					.foregroundColor(.white)
+					.foregroundColor(.purple)
 					.font(.system(size: 28, weight: .bold))
 					.frame(maxWidth: .infinity, alignment: .leading)
 					.padding(.leading, 20)
@@ -111,7 +111,6 @@ struct OptionsView: View {
 				}
 			}
 		}
-		.background(.purple)
 	}
 }
 
